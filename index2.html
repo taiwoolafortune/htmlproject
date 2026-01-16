@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta chacrset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+      charset="UTF-8=en "
+    />
+    <link rel="stylesheet" href="" />
+    <title>Document</title>
+
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+          "Lucida Sans", Arial, sans-serif;
+      }
+      td {
+        border: 2px solid #000;
+        padding: 5px;
+        text-align: justify;
+      }
+
+      tr:nth-child(even) {
+        background-color: rgb(66, 13, 173);
+        color: rgb(17, 235, 133);
+      }
+    </style>
+  </head>
+
+  <body>
+    <table>
+      <thead>
+        <tr>
+          <td>company</td>
+          <td>first name</td>
+          <td>last name</td>
+          <td>email</td>
+          <td>country</td>
+        </tr>
+
+        <tr>
+          <td>company</td>
+          <td>first name</td>
+          <td>last name</td>
+          <td>email</td>
+          <td>country</td>
+        </tr>
+
+        <tr>
+          <td>company</td>
+          <td>first name</td>
+          <td>last name</td>
+          <td>email</td>
+          <td>country</td>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>engxi</td>
+          <td>ola</td>
+          <td>osb</td>
+          <td>obs@gmail.com</td>
+          <td>nigeria</td>
+        </tr>
+        <tr>
+          <td>engxi</td>
+          <td>ola</td>
+          <td>osb</td>
+          <td>obs@gmail.com</td>
+          <td>nigeria</td>
+        </tr>
+        <tr>
+          <td>engxi</td>
+          <td>ola</td>
+          <td>osb</td>
+          <td>obs@gmail.com</td>
+          <td>nigeria</td>
+        </tr>
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <td></td>
+          <td></td>
+          <td>Sum</td>
+          <td>6</td>
+          <td></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <br />
+
+    <!-- form  -->
+    <input type="email" />
+    <input type="number" />
+    <input type="password" />
+    <input type="image" />
+    <input type="range" />
+    <input type="color" />
+    <input type="checkbox" />
+    <input type="datetime-local" />
+
+    <!-- login page -->
+    <section class="form-container">
+      <form>
+        <div>
+          <label>email:</label>
+          <br />
+          <input type="email" />
+        </div>
+
+        <div>
+          <label for="password">Password</label>
+          <br />
+          <input type="password" />
+        </div>
+
+        <br />
+
+        <button>login</button>
+        <div>
+          <label for="remember me"> Remember me</label>
+          <input type="checkbox" />
+        </div>
+      </form>
+    </section>
+
+    <br />
+
+    <textarea aria-label="textarea" rows="5" cols="20"> </textarea>
+
+    <!-- SELECT INPUT -->
+    <select>
+      <option>Nigeria</option>
+      <option>USA</option>
+      <option>UK</option>
+      <option>Canada</option>
+      <select></select>
+    </select>
+
+    <!-- WITH OPTION GROUPS -->
+
+    <select>
+      <optgroup label="Africa">
+        <option>Kenya</option>
+        <option>Morrocco</option>
+        <option>Nigeria</option>
+      </optgroup>
+      <optgroup label="American">
+        <option>Kenya</option>
+        <option>Morrocco</option>
+        <option>Nigeria</option>
+      </optgroup>
+      <optgroup label="Asia">
+        <option>China</option>
+        <option>Iran</option>
+        <option>Iraq</option>
+        <option>Phillipine</option>
+      </optgroup>
+    </select>
+
+    <!-- FORM VALIDATION -->
+    <input value="OLAIDE" type="tel" readonly min="11" maxlength="11" />
+    <form>
+      <input type="tel" min="11" maxlength="11" />
+      <input autocomplete="tel" />
+      <input pattern="[A-Za-z1-9]{3}" type="text" required />
+      <input type="submit" />
+    </form>
+  </body>
+</html>
